@@ -10,6 +10,7 @@ Reducing repeated stuff and make life easier 😍
 - `AI/agent_introduction.md` — Agent 智能体概念
 - `AI/ai_tools_and_models.md` — AI 工具与模型清单
 - `AI/ai_trends.md` — 国内 AI 七条主线格局与 AI 辅助开发工作流
+- `AI/how_to_write_agent_md.md` — 如何写好 AGENTS.md / GEMINI.md / CLAUDE.md
 - `AI/stable_diffusion.md` — Stable Diffusion 笔记
 - `AI/openclaw/deploy_openclaw_on_server.md` — OpenClaw 服务器部署
 - `AI/openclaw/openclaw_ecosystem_and_skills.md` — OpenClaw 生态与 Skills
@@ -88,9 +89,9 @@ Reducing repeated stuff and make life easier 😍
 - 忘了某个 git / docker / ros 命令怎么写 → 对应目录下 `*_common_operations.md`
 - C++ `static` / `const` 各种用法分不清 → `CXX/static_and_const_keywords.md`
 - C++ 引用到底是什么、和指针区别 → `CXX/references_explained.md`
-- 想做内存零拷贝优化 → `OS/zero_copy.md`
-- 光猫 / 路由器网段合并不通 → `OS/home_network_segment_merge.md`
-- Windows 共享 / Smb 配置 → `OS/smb_protocol_introduction.md`、`OS/windows_file_sharing_setup.md`
+- 想做内存零拷贝优化 → `Embeded_dev/zero_copy.md`
+- 光猫 / 路由器网段合并不通 → `OS/windows/home_network_segment_merge.md`
+- Windows 共享 / Smb 配置 → `OS/windows/smb_protocol_introduction.md`、`OS/windows/windows_file_sharing_setup.md`
 - 远程服务器上用 VSCode 连 Docker 开发 → `Docker/access_remote_docker_with_vscode.md`
 - 用 valgrind / ASan 查内存问题 → `Embeded_dev/debugging_with_valgrind_and_asan.md`
 - Python 包管理 / 虚拟环境 / 换源 → `Python/uv_notes.md`
@@ -100,3 +101,4 @@ Reducing repeated stuff and make life easier 😍
 - gRPC vs REST 怎么选、HTTP/3 为什么用 UDP → `Web/RPC_intro.md`
 - 相机外参标定输出的欧拉角为什么不是 0 而是 ±90° → `Calibration/extrinsic_zero_reference.md`
 - 图像从相机到 DDR 经过哪些环节、为什么丢帧 → `Calibration/camera_to_soc_pipeline.md`
+- AGENTS.md / CLAUDE.md 该写什么不该写什么 → `AI/how_to_write_agent_md.md`

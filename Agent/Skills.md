@@ -65,6 +65,53 @@ Matt Pocock 的 `mattpocock/skills` 是一个专为真实工程环境设计的 *
 
 
 
+### 4. 技能列表和使用
+#### 一、已安装的技能列表
+
+#####  1. 工程与架构开发（Engineering）
+   * ask-matt：不知道当前任务该用哪个流程时，向其咨询最佳匹配技能
+   * code-review：双维度代码审查（规范 Standards + 需求 Spec 双并行评审）
+   * codebase-design：深度模块设计与接口打磨词汇库
+   * diagnosing-bugs：疑难 Bug 与性能退化的结构化排查诊断
+   * domain-modeling：领域模型沉淀、术语词汇表（GLOSSARY）与架构决策记录（ADR）
+   * implement / implement-spec：根据 Spec 需求文档或 Tickets 进行落地编码实现
+   * improve-codebase-architecture：全库扫描深层优化机会并生成可视化 HTML 报告
+   * pr：自动生成结构化、高质量的 Pull Request 描述
+   * prototype：快速构建抛弃型原型验证技术可行性
+   * research：深入权威来源调研技术方案并沉淀为 Markdown 报告
+   * retro：编码会话复盘与总结
+   * tdd：测试驱动开发流程（Red-Green-Refactor 循环）
+   * to-spec：把当前对话内容沉淀为完整的工程需求规范（Spec）
+   * to-tickets：把方案或对话切分成带有依赖关系的追踪任务（Tickets）
+   * triage：Issue 与外部 PR 的自动化分拣、标签与校验
+   * wayfinder：拆解跨多会话的大型复杂任务
+   * wizard：自动生成交互式 Bash 引导脚本（用于人工配置凭证、云资源等场景）
+   * setup-matt-pocock-skills：为当前仓库初始化关联的 Issue Tracker 和标签体系
+
+#####  2. 生产力与协作（Productivity）
+   * grill-me / grilling：高强度质询面试，极限压力测试你的设计或思路
+   * grill-with-docs：在边质询边反思的同时生成 ADR 与术语表
+   * handoff：将当前会话状态压缩为标准交接文档，供其他会话或 Agent 继续
+   * teach：在当前工作区内向你深入讲解特定技术概念或技巧
+   * to-questionnaire：把难以决策的问题转化为结构化问卷
+   * wait-what：快速叫停上一步并重新梳理表达思路
+   * writing-for-agents：为 AI Agent 编写规则与提示词文档
+
+  ---
+
+#### 二、如何使用
+
+在后续与 Gemini CLI 对话时，你可以直接通过名称或意图调用这些能力，例如：
+
+   -  项目首次初始化：
+       帮我运行 setup-matt-pocock-skills
+   -  压力测试设计方案：
+       用 grill-me 针对我们刚刚设计的架构对我进行质询
+   -  排查疑难 Bug：
+       帮我用 diagnosing-bugs 诊断这个段错误问题
+   - 生成需求 Spec 或分解 Tickets：
+       把我们刚才讨论的内容用 to-spec 整理出来
+
 ### 总结
 
 `mattpocock/skills` 本质上是一套**写给 AI 看的“高级工程师标准操作流程（SOP）”**。
